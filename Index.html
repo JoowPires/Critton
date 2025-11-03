@@ -1,0 +1,139 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Corretora de Seguros Moderna</title>
+  <meta name="description" content="Corretora de seguros: proteja seu patrimônio com planos Auto, Residencial e Vida. Atendimento 100% personalizado e seguro." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts para tipografia moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <!-- Ícones FontAwesome (opcional, pode usar SVG inline) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-ab..." crossorigin="anonymous" />
+</head>
+<body>
+  <!-- Cabeçalho fixo com logotipo e navegação -->
+  <header class="cabecalho" role="banner">
+    <div class="container">
+      <a href="#" class="logo" aria-label="Ir para início"><img src="assets/img/logo critton.png" alt="Logo da Corretora" /></a>
+      <nav class="navegacao" role="navigation" aria-label="Menu principal">
+        <button class="menu-toggle" aria-label="Abrir/Fechar menu" aria-expanded="false">
+          <span class="menu-icon"></span>
+        </button>
+        <ul class="menu">
+          <li><a href="#planos">Seguros</a></li>
+          <li><a href="#depoimentos">Consorcio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section / Seção de destaque -->
+  <section class="hero" tabindex="0">
+    <div class="container">
+      <h1>Protegendo o que importa para você</h1>
+      <p>Garanta tranquilidade para sua família, sua casa e seu veículo. Planos flexíveis, atendimento humano, confiança digital.</p>
+      <a href="#contato" class="btn btn-primario">Solicite uma cotação</a>
+    </div>
+  </section>
+
+  <!-- Seção de Planos -->
+  <main id="planos" class="planos" role="main">
+    <div class="container">
+      <h2>Conheça nossos principais planos</h2>
+      <div class="planos-grid">
+        <article class="plano-card" tabindex="0">
+          <img src="assets/img/auto.jpg" alt="Seguro Auto" />
+          <h3>Seguro Auto</h3>
+          <p>Cobertura completa contra roubo, furto, colisão, incêndio, terceiros e assistência 24h para o seu veículo.</p>
+          <a href="#contato" class="btn btn-secundario">Quero Cotação</a>
+        </article>
+        <article class="plano-card" tabindex="0">
+          <img src="assets/img/residencial.jpg" alt="Seguro Residencial" />
+          <h3>Seguro Residencial</h3>
+          <p>Proteja seu imóvel contra danos, incêndios, furtos, desastres naturais e conte com assistência emergencial.</p>
+          <a href="#contato" class="btn btn-secundario">Quero Cotação</a>
+        </article>
+        <article class="plano-card" tabindex="0">
+          <img src="assets/img/vida.jpg" alt="Seguro de Vida" />
+          <h3>Seguro de Vida</h3>
+          <p>Segurança e amparo financeiro para você e sua família em caso de imprevistos com coberturas sob medida.</p>
+          <a href="#contato" class="btn btn-secundario">Quero Cotação</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- Seção de Depoimentos -->
+  <section id="depoimentos" class="depoimentos" aria-labelledby="depoimentos-titulo">
+    <div class="container">
+      <h2 id="depoimentos-titulo">O que nossos clientes dizem</h2>
+      <div class="depoimentos-slider" aria-live="polite">
+        <!-- Slides serão populados pelo JavaScript -->
+      </div>
+      <div class="depoimentos-controles" aria-label="Controle de depoimentos">
+        <button class="depoimento-prev" aria-label="Anterior"><i class="fa fa-chevron-left"></i></button>
+        <button class="depoimento-next" aria-label="Próximo"><i class="fa fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulário de Contato -->
+  <section id="contato" class="contato" aria-labelledby="contato-titulo">
+    <div class="container">
+      <h2 id="contato-titulo">Fale conosco</h2>
+      <form id="form-contato" autocomplete="off" novalidate>
+        <div class="form-group">
+          <label for="nome">Nome <span aria-hidden="true">*</span></label>
+          <input type="text" id="nome" name="nome" required aria-required="true" placeholder="Seu nome completo" />
+          <span class="erro"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required aria-required="true" placeholder="seu@email.com" />
+          <span class="erro"></span>
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem <span aria-hidden="true">*</span></label>
+          <textarea id="mensagem" name="mensagem" required aria-required="true" placeholder="Como podemos ajudar?" rows="4"></textarea>
+          <span class="erro"></span>
+        </div>
+        <button type="submit" class="btn btn-primario">Enviar mensagem</button>
+        <div id="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape" role="contentinfo">
+    <div class="container">
+      <div class="rodape-bloco">
+        <a class="rodape-logo" href="#">
+          <img src="assets/img/logo.svg" alt="Logo da Corretora" />
+        </a>
+        <div class="rodape-contatos">
+          <p>Atendimento: <a href="tel:+5511999998888">(11) 99999-8888</a> • contato@seusite.com.br</p>
+          <p>Endereço: Av. Exemplo, 1001, Centro, São Paulo • CEP 01000-000</p>
+        </div>
+      </div>
+      <ul class="rodape-links">
+        <li><a href="#">Política de Privacidade</a></li>
+        <li><a href="#">Termos de Uso</a></li>
+      </ul>
+      <div class="rodape-sociais">
+        <a href="#" aria-label="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <p class="rodape-copyright">© 2025 Sua Corretora. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
